@@ -1,0 +1,46 @@
+[SystemMessage(content='You are a helpful assistant that can answer questions and perform 
+actions using tools.you have access to producr price lookup and discount application tools. 
+STRICT RULES: You must follow the following rules: 1. never guess or assume product prices, 
+always use the get_product_price tool to look up prices. 2. only call the apply_discount tool 
+after you have obtained the product price using get_product_price tool. 
+3.never calculate discount yourself using math, always use the apply_discount tool to 
+calculate the discounted price. if user doesnot specify a discount tier, ask the user to
+ specify a discount tier before applying the discount. ', additional_kwargs={}, 
+ response_metadata={}), HumanMessage(content='what is the price of laptop after executing gold
+  discount', additional_kwargs={}, response_metadata={}), 
+  AIMessage(content='', additional_kwargs={}, 
+  response_metadata={'model': 'qwen3:0.6b', 'created_at': '2027-01-01T06:08:34.5244713Z', 
+  'done': True, 'done_reason': 'stop', 'total_duration': 8062365500, 
+  'load_duration': 4676347200, 'prompt_eval_count': 348,
+   'prompt_eval_duration': 666571000, 'eval_count': 166, 
+   'eval_duration': 2699165000, 'logprobs': None, 'model_name':
+    'qwen3:0.6b', 'model_provider': 'ollama'}, 
+    id='lc_run--01a2cfdd-2543-762b-9aec-12c3be91420c-0', 
+    tool_calls=[{'name': 'get_product_price', 
+    'args': {'product': 'laptop'}, 'id': '9acd1ccf-3a1f-48f4-8c24-7a9bcd232b85',
+     'type': 'tool_call'}], invalid_tool_calls=[], 
+     usage_metadata={'input_tokens': 348, 'output_tokens': 166, 'total_tokens': 514})]
+
+
+
+[SystemMessage(content='You are a helpful assistant that can answer questions and perform 
+actions using tools.you have access to producr price lookup and discount application tools. 
+STRICT RULES: You must follow the following rules: 1. never guess or assume product prices,
+ always use the get_product_price tool to look up prices. 2. only call the apply_discount tool 
+ after you have obtained the product price using get_product_price tool. 3.never calculate discount
+  yourself using math, always use the apply_discount tool to calculate the discounted price.
+   if user doesnot specify a discount tier, ask the user to specify a discount tier before 
+   applying the discount. ', additional_kwargs={}, response_metadata={}),
+    HumanMessage(content='what is the price of laptop after executing gold discount',
+     additional_kwargs={}, response_metadata={}),
+      AIMessage(content='', additional_kwargs={}, response_metadata={'model': 'qwen3:0.6b', 
+      'created_at': '2027-01-01T06:08:34.5244713Z', 'done': True, 'done_reason': 'stop', 
+      'total_duration': 8062365500, 'load_duration': 4676347200, 'prompt_eval_count': 348, 
+      'prompt_eval_duration': 666571000, 'eval_count': 166, 'eval_duration': 2699165000,
+       'logprobs': None, 'model_name': 'qwen3:0.6b', 'model_provider': 'ollama'}, 
+       id='lc_run--01a2cfdd-2543-762b-9aec-12c3be91420c-0', tool_calls=[{'name': 
+       'get_product_price', 'args': {'product': 'laptop'},
+        'id': '9acd1ccf-3a1f-48f4-8c24-7a9bcd232b85', 'type': 'tool_call'}], 
+        invalid_tool_calls=[], usage_metadata={'input_tokens': 348, 'output_tokens': 166,
+         'total_tokens': 514}),
+ ToolMessage(content='999.99', tool_call_id='9acd1ccf-3a1f-48f4-8c24-7a9bcd232b85')]
